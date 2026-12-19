@@ -1,0 +1,25 @@
+{
+  "name": "playwright-ai-challenge",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:network": "playwright test tests/network-interception.spec.ts",
+    "report:html": "playwright show-report",
+    "report:allure": "allure generate allure-results --clean -o allure-report && allure open allure-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "allure-commandline": "^2.46.2",
+    "allure-playwright": "^3.16.0",
+    "dotenv": "^18.0.10",
+    "typescript": "^7.1.2"
+  }
+}
